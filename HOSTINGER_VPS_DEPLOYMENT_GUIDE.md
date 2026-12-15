@@ -259,7 +259,7 @@ You should see:
 ```
 ✅ SuperAdmin account created
    Email:    superadmin@voltcore.in
-   Password: REMOVED
+   Password: SUPERADMIN_PASSWORD from .env
 
 📋 Next steps:
    1. Login at /superadmin with the credentials above
